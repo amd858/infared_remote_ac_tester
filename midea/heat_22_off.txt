@@ -1,0 +1,600 @@
+0-4138 Gray code: Phases: 0
+4138-8551 Gray code: Phases: 1
+8551-12931 Gray code: Phases: 0
+12931-13486 Gray code: Phases: 1
+13486-15083 Gray code: Phases: 0
+15083-15638 Gray code: Phases: 1
+15638-16159 Gray code: Phases: 0
+16159-16714 Gray code: Phases: 1
+16714-18311 Gray code: Phases: 0
+18311-18866 Gray code: Phases: 1
+18866-20464 Gray code: Phases: 0
+20464-21019 Gray code: Phases: 1
+21019-21540 Gray code: Phases: 0
+21540-22095 Gray code: Phases: 1
+22095-22616 Gray code: Phases: 0
+22616-23171 Gray code: Phases: 1
+23171-24768 Gray code: Phases: 0
+24768-25323 Gray code: Phases: 1
+25323-25845 Gray code: Phases: 0
+25845-26399 Gray code: Phases: 1
+26399-26921 Gray code: Phases: 0
+26921-27476 Gray code: Phases: 1
+27476-29073 Gray code: Phases: 0
+29073-29628 Gray code: Phases: 1
+29628-30149 Gray code: Phases: 0
+30149-30704 Gray code: Phases: 1
+30704-31225 Gray code: Phases: 0
+31225-31780 Gray code: Phases: 1
+31780-33378 Gray code: Phases: 0
+33378-33933 Gray code: Phases: 1
+33933-35530 Gray code: Phases: 0
+35530-36085 Gray code: Phases: 1
+36085-36606 Gray code: Phases: 0
+36606-37161 Gray code: Phases: 1
+37161-38759 Gray code: Phases: 0
+38759-39314 Gray code: Phases: 1
+39314-39835 Gray code: Phases: 0
+39835-40390 Gray code: Phases: 1
+40390-41987 Gray code: Phases: 0
+41987-42542 Gray code: Phases: 1
+42542-44139 Gray code: Phases: 0
+44139-44694 Gray code: Phases: 1
+44694-46292 Gray code: Phases: 0
+46292-46847 Gray code: Phases: 1
+46847-48444 Gray code: Phases: 0
+48444-48999 Gray code: Phases: 1
+48999-49520 Gray code: Phases: 0
+49520-50075 Gray code: Phases: 1
+50075-51673 Gray code: Phases: 0
+51673-52228 Gray code: Phases: 1
+52228-53825 Gray code: Phases: 0
+53825-54380 Gray code: Phases: 1
+54380-55977 Gray code: Phases: 0
+55977-56532 Gray code: Phases: 1
+56532-57053 Gray code: Phases: 0
+57053-57608 Gray code: Phases: 1
+57608-58130 Gray code: Phases: 0
+58130-58685 Gray code: Phases: 1
+58685-59206 Gray code: Phases: 0
+59206-59761 Gray code: Phases: 1
+59761-60282 Gray code: Phases: 0
+60282-60837 Gray code: Phases: 1
+60837-62434 Gray code: Phases: 0
+62434-62989 Gray code: Phases: 1
+62989-63511 Gray code: Phases: 0
+63511-64066 Gray code: Phases: 1
+64066-64587 Gray code: Phases: 0
+64587-65142 Gray code: Phases: 1
+65142-66739 Gray code: Phases: 0
+66739-67294 Gray code: Phases: 1
+67294-68891 Gray code: Phases: 0
+68891-69446 Gray code: Phases: 1
+69446-71044 Gray code: Phases: 0
+71044-71599 Gray code: Phases: 1
+71599-72120 Gray code: Phases: 0
+72120-72675 Gray code: Phases: 1
+72675-73196 Gray code: Phases: 0
+73196-73751 Gray code: Phases: 1
+73751-74272 Gray code: Phases: 0
+74272-74827 Gray code: Phases: 1
+74827-75348 Gray code: Phases: 0
+75348-75903 Gray code: Phases: 1
+75903-76425 Gray code: Phases: 0
+76425-76980 Gray code: Phases: 1
+76980-77501 Gray code: Phases: 0
+77501-78056 Gray code: Phases: 1
+78056-78577 Gray code: Phases: 0
+78577-79132 Gray code: Phases: 1
+79132-79653 Gray code: Phases: 0
+79653-80208 Gray code: Phases: 1
+80208-81806 Gray code: Phases: 0
+81806-82360 Gray code: Phases: 1
+82360-83958 Gray code: Phases: 0
+83958-84513 Gray code: Phases: 1
+84513-86110 Gray code: Phases: 0
+86110-86665 Gray code: Phases: 1
+86665-88263 Gray code: Phases: 0
+88263-88818 Gray code: Phases: 1
+88818-90415 Gray code: Phases: 0
+90415-90970 Gray code: Phases: 1
+90970-96163 Gray code: Phases: 0
+96163-100577 Gray code: Phases: 1
+100577-104957 Gray code: Phases: 0
+104957-105511 Gray code: Phases: 1
+105511-107109 Gray code: Phases: 0
+107109-107664 Gray code: Phases: 1
+107664-108185 Gray code: Phases: 0
+108185-108740 Gray code: Phases: 1
+108740-110337 Gray code: Phases: 0
+110337-110892 Gray code: Phases: 1
+110892-112490 Gray code: Phases: 0
+112490-113045 Gray code: Phases: 1
+113045-113566 Gray code: Phases: 0
+113566-114121 Gray code: Phases: 1
+114121-114642 Gray code: Phases: 0
+114642-115197 Gray code: Phases: 1
+115197-116794 Gray code: Phases: 0
+116794-117349 Gray code: Phases: 1
+117349-117871 Gray code: Phases: 0
+117871-118426 Gray code: Phases: 1
+118426-118947 Gray code: Phases: 0
+118947-119502 Gray code: Phases: 1
+119502-121099 Gray code: Phases: 0
+121099-121654 Gray code: Phases: 1
+121654-122175 Gray code: Phases: 0
+122175-122730 Gray code: Phases: 1
+122730-123252 Gray code: Phases: 0
+123252-123807 Gray code: Phases: 1
+123807-125404 Gray code: Phases: 0
+125404-125959 Gray code: Phases: 1
+125959-127556 Gray code: Phases: 0
+127556-128111 Gray code: Phases: 1
+128111-128632 Gray code: Phases: 0
+128632-129187 Gray code: Phases: 1
+129187-130785 Gray code: Phases: 0
+130785-131340 Gray code: Phases: 1
+131340-131861 Gray code: Phases: 0
+131861-132416 Gray code: Phases: 1
+132416-134013 Gray code: Phases: 0
+134013-134568 Gray code: Phases: 1
+134568-136166 Gray code: Phases: 0
+136166-136721 Gray code: Phases: 1
+136721-138318 Gray code: Phases: 0
+138318-138873 Gray code: Phases: 1
+138873-140470 Gray code: Phases: 0
+140470-141025 Gray code: Phases: 1
+141025-141547 Gray code: Phases: 0
+141547-142102 Gray code: Phases: 1
+142102-143699 Gray code: Phases: 0
+143699-144254 Gray code: Phases: 1
+144254-145851 Gray code: Phases: 0
+145851-146406 Gray code: Phases: 1
+146406-148004 Gray code: Phases: 0
+148004-148559 Gray code: Phases: 1
+148559-149080 Gray code: Phases: 0
+149080-149635 Gray code: Phases: 1
+149635-150156 Gray code: Phases: 0
+150156-150711 Gray code: Phases: 1
+150711-151232 Gray code: Phases: 0
+151232-151787 Gray code: Phases: 1
+151787-152308 Gray code: Phases: 0
+152308-152863 Gray code: Phases: 1
+152863-154461 Gray code: Phases: 0
+154461-155016 Gray code: Phases: 1
+155016-155537 Gray code: Phases: 0
+155537-156092 Gray code: Phases: 1
+156092-156613 Gray code: Phases: 0
+156613-157168 Gray code: Phases: 1
+157168-158765 Gray code: Phases: 0
+158765-159320 Gray code: Phases: 1
+159320-160918 Gray code: Phases: 0
+160918-161473 Gray code: Phases: 1
+161473-163070 Gray code: Phases: 0
+163070-163625 Gray code: Phases: 1
+163625-164146 Gray code: Phases: 0
+164146-164701 Gray code: Phases: 1
+164701-165223 Gray code: Phases: 0
+165223-165778 Gray code: Phases: 1
+165778-166299 Gray code: Phases: 0
+166299-166854 Gray code: Phases: 1
+166854-167375 Gray code: Phases: 0
+167375-167930 Gray code: Phases: 1
+167930-168451 Gray code: Phases: 0
+168451-169006 Gray code: Phases: 1
+169006-169527 Gray code: Phases: 0
+169527-170082 Gray code: Phases: 1
+170082-170603 Gray code: Phases: 0
+170603-171158 Gray code: Phases: 1
+171158-171680 Gray code: Phases: 0
+171680-172235 Gray code: Phases: 1
+172235-173832 Gray code: Phases: 0
+173832-174387 Gray code: Phases: 1
+174387-175984 Gray code: Phases: 0
+175984-176539 Gray code: Phases: 1
+176539-178137 Gray code: Phases: 0
+178137-178692 Gray code: Phases: 1
+178692-180289 Gray code: Phases: 0
+180289-180844 Gray code: Phases: 1
+180844-182442 Gray code: Phases: 0
+182442-182997 Gray code: Phases: 1
+0-4138 Gray code: Intervals: 4.13 ms, 241 Hz
+4138-8551 Gray code: Intervals: 4.41 ms, 226 Hz
+8551-12931 Gray code: Intervals: 4.38 ms, 228 Hz
+12931-13486 Gray code: Intervals: 555 탎, 1.80 kHz
+13486-15083 Gray code: Intervals: 1.59 ms, 626 Hz
+15083-15638 Gray code: Intervals: 555 탎, 1.80 kHz
+15638-16159 Gray code: Intervals: 521 탎, 1.92 kHz
+16159-16714 Gray code: Intervals: 555 탎, 1.80 kHz
+16714-18311 Gray code: Intervals: 1.59 ms, 626 Hz
+18311-18866 Gray code: Intervals: 555 탎, 1.80 kHz
+18866-20464 Gray code: Intervals: 1.59 ms, 625 Hz
+20464-21019 Gray code: Intervals: 555 탎, 1.80 kHz
+21019-21540 Gray code: Intervals: 521 탎, 1.92 kHz
+21540-22095 Gray code: Intervals: 555 탎, 1.80 kHz
+22095-22616 Gray code: Intervals: 521 탎, 1.92 kHz
+22616-23171 Gray code: Intervals: 555 탎, 1.80 kHz
+23171-24768 Gray code: Intervals: 1.59 ms, 626 Hz
+24768-25323 Gray code: Intervals: 555 탎, 1.80 kHz
+25323-25845 Gray code: Intervals: 522 탎, 1.92 kHz
+25845-26399 Gray code: Intervals: 554 탎, 1.80 kHz
+26399-26921 Gray code: Intervals: 522 탎, 1.92 kHz
+26921-27476 Gray code: Intervals: 555 탎, 1.80 kHz
+27476-29073 Gray code: Intervals: 1.59 ms, 626 Hz
+29073-29628 Gray code: Intervals: 555 탎, 1.80 kHz
+29628-30149 Gray code: Intervals: 521 탎, 1.92 kHz
+30149-30704 Gray code: Intervals: 555 탎, 1.80 kHz
+30704-31225 Gray code: Intervals: 521 탎, 1.92 kHz
+31225-31780 Gray code: Intervals: 555 탎, 1.80 kHz
+31780-33378 Gray code: Intervals: 1.59 ms, 625 Hz
+33378-33933 Gray code: Intervals: 555 탎, 1.80 kHz
+33933-35530 Gray code: Intervals: 1.59 ms, 626 Hz
+35530-36085 Gray code: Intervals: 555 탎, 1.80 kHz
+36085-36606 Gray code: Intervals: 521 탎, 1.92 kHz
+36606-37161 Gray code: Intervals: 555 탎, 1.80 kHz
+37161-38759 Gray code: Intervals: 1.59 ms, 625 Hz
+38759-39314 Gray code: Intervals: 555 탎, 1.80 kHz
+39314-39835 Gray code: Intervals: 521 탎, 1.92 kHz
+39835-40390 Gray code: Intervals: 555 탎, 1.80 kHz
+40390-41987 Gray code: Intervals: 1.59 ms, 626 Hz
+41987-42542 Gray code: Intervals: 555 탎, 1.80 kHz
+42542-44139 Gray code: Intervals: 1.59 ms, 626 Hz
+44139-44694 Gray code: Intervals: 555 탎, 1.80 kHz
+44694-46292 Gray code: Intervals: 1.59 ms, 625 Hz
+46292-46847 Gray code: Intervals: 555 탎, 1.80 kHz
+46847-48444 Gray code: Intervals: 1.59 ms, 626 Hz
+48444-48999 Gray code: Intervals: 555 탎, 1.80 kHz
+48999-49520 Gray code: Intervals: 521 탎, 1.92 kHz
+49520-50075 Gray code: Intervals: 555 탎, 1.80 kHz
+50075-51673 Gray code: Intervals: 1.59 ms, 625 Hz
+51673-52228 Gray code: Intervals: 555 탎, 1.80 kHz
+52228-53825 Gray code: Intervals: 1.59 ms, 626 Hz
+53825-54380 Gray code: Intervals: 555 탎, 1.80 kHz
+54380-55977 Gray code: Intervals: 1.59 ms, 626 Hz
+55977-56532 Gray code: Intervals: 555 탎, 1.80 kHz
+56532-57053 Gray code: Intervals: 521 탎, 1.92 kHz
+57053-57608 Gray code: Intervals: 555 탎, 1.80 kHz
+57608-58130 Gray code: Intervals: 522 탎, 1.92 kHz
+58130-58685 Gray code: Intervals: 555 탎, 1.80 kHz
+58685-59206 Gray code: Intervals: 521 탎, 1.92 kHz
+59206-59761 Gray code: Intervals: 555 탎, 1.80 kHz
+59761-60282 Gray code: Intervals: 521 탎, 1.92 kHz
+60282-60837 Gray code: Intervals: 555 탎, 1.80 kHz
+60837-62434 Gray code: Intervals: 1.59 ms, 626 Hz
+62434-62989 Gray code: Intervals: 555 탎, 1.80 kHz
+62989-63511 Gray code: Intervals: 522 탎, 1.92 kHz
+63511-64066 Gray code: Intervals: 555 탎, 1.80 kHz
+64066-64587 Gray code: Intervals: 521 탎, 1.92 kHz
+64587-65142 Gray code: Intervals: 555 탎, 1.80 kHz
+65142-66739 Gray code: Intervals: 1.59 ms, 626 Hz
+66739-67294 Gray code: Intervals: 555 탎, 1.80 kHz
+67294-68891 Gray code: Intervals: 1.59 ms, 626 Hz
+68891-69446 Gray code: Intervals: 555 탎, 1.80 kHz
+69446-71044 Gray code: Intervals: 1.59 ms, 625 Hz
+71044-71599 Gray code: Intervals: 555 탎, 1.80 kHz
+71599-72120 Gray code: Intervals: 521 탎, 1.92 kHz
+72120-72675 Gray code: Intervals: 555 탎, 1.80 kHz
+72675-73196 Gray code: Intervals: 521 탎, 1.92 kHz
+73196-73751 Gray code: Intervals: 555 탎, 1.80 kHz
+73751-74272 Gray code: Intervals: 521 탎, 1.92 kHz
+74272-74827 Gray code: Intervals: 555 탎, 1.80 kHz
+74827-75348 Gray code: Intervals: 521 탎, 1.92 kHz
+75348-75903 Gray code: Intervals: 555 탎, 1.80 kHz
+75903-76425 Gray code: Intervals: 522 탎, 1.92 kHz
+76425-76980 Gray code: Intervals: 555 탎, 1.80 kHz
+76980-77501 Gray code: Intervals: 521 탎, 1.92 kHz
+77501-78056 Gray code: Intervals: 555 탎, 1.80 kHz
+78056-78577 Gray code: Intervals: 521 탎, 1.92 kHz
+78577-79132 Gray code: Intervals: 555 탎, 1.80 kHz
+79132-79653 Gray code: Intervals: 521 탎, 1.92 kHz
+79653-80208 Gray code: Intervals: 555 탎, 1.80 kHz
+80208-81806 Gray code: Intervals: 1.59 ms, 625 Hz
+81806-82360 Gray code: Intervals: 554 탎, 1.80 kHz
+82360-83958 Gray code: Intervals: 1.59 ms, 625 Hz
+83958-84513 Gray code: Intervals: 555 탎, 1.80 kHz
+84513-86110 Gray code: Intervals: 1.59 ms, 626 Hz
+86110-86665 Gray code: Intervals: 555 탎, 1.80 kHz
+86665-88263 Gray code: Intervals: 1.59 ms, 625 Hz
+88263-88818 Gray code: Intervals: 555 탎, 1.80 kHz
+88818-90415 Gray code: Intervals: 1.59 ms, 626 Hz
+90415-90970 Gray code: Intervals: 555 탎, 1.80 kHz
+90970-96163 Gray code: Intervals: 5.19 ms, 192 Hz
+96163-100577 Gray code: Intervals: 4.41 ms, 226 Hz
+100577-104957 Gray code: Intervals: 4.38 ms, 228 Hz
+104957-105511 Gray code: Intervals: 554 탎, 1.80 kHz
+105511-107109 Gray code: Intervals: 1.59 ms, 625 Hz
+107109-107664 Gray code: Intervals: 555 탎, 1.80 kHz
+107664-108185 Gray code: Intervals: 521 탎, 1.92 kHz
+108185-108740 Gray code: Intervals: 555 탎, 1.80 kHz
+108740-110337 Gray code: Intervals: 1.59 ms, 626 Hz
+110337-110892 Gray code: Intervals: 555 탎, 1.80 kHz
+110892-112490 Gray code: Intervals: 1.59 ms, 625 Hz
+112490-113045 Gray code: Intervals: 555 탎, 1.80 kHz
+113045-113566 Gray code: Intervals: 521 탎, 1.92 kHz
+113566-114121 Gray code: Intervals: 555 탎, 1.80 kHz
+114121-114642 Gray code: Intervals: 521 탎, 1.92 kHz
+114642-115197 Gray code: Intervals: 555 탎, 1.80 kHz
+115197-116794 Gray code: Intervals: 1.59 ms, 626 Hz
+116794-117349 Gray code: Intervals: 555 탎, 1.80 kHz
+117349-117871 Gray code: Intervals: 522 탎, 1.92 kHz
+117871-118426 Gray code: Intervals: 555 탎, 1.80 kHz
+118426-118947 Gray code: Intervals: 521 탎, 1.92 kHz
+118947-119502 Gray code: Intervals: 555 탎, 1.80 kHz
+119502-121099 Gray code: Intervals: 1.59 ms, 626 Hz
+121099-121654 Gray code: Intervals: 555 탎, 1.80 kHz
+121654-122175 Gray code: Intervals: 521 탎, 1.92 kHz
+122175-122730 Gray code: Intervals: 555 탎, 1.80 kHz
+122730-123252 Gray code: Intervals: 522 탎, 1.92 kHz
+123252-123807 Gray code: Intervals: 555 탎, 1.80 kHz
+123807-125404 Gray code: Intervals: 1.59 ms, 626 Hz
+125404-125959 Gray code: Intervals: 555 탎, 1.80 kHz
+125959-127556 Gray code: Intervals: 1.59 ms, 626 Hz
+127556-128111 Gray code: Intervals: 555 탎, 1.80 kHz
+128111-128632 Gray code: Intervals: 521 탎, 1.92 kHz
+128632-129187 Gray code: Intervals: 555 탎, 1.80 kHz
+129187-130785 Gray code: Intervals: 1.59 ms, 625 Hz
+130785-131340 Gray code: Intervals: 555 탎, 1.80 kHz
+131340-131861 Gray code: Intervals: 521 탎, 1.92 kHz
+131861-132416 Gray code: Intervals: 555 탎, 1.80 kHz
+132416-134013 Gray code: Intervals: 1.59 ms, 626 Hz
+134013-134568 Gray code: Intervals: 555 탎, 1.80 kHz
+134568-136166 Gray code: Intervals: 1.59 ms, 625 Hz
+136166-136721 Gray code: Intervals: 555 탎, 1.80 kHz
+136721-138318 Gray code: Intervals: 1.59 ms, 626 Hz
+138318-138873 Gray code: Intervals: 555 탎, 1.80 kHz
+138873-140470 Gray code: Intervals: 1.59 ms, 626 Hz
+140470-141025 Gray code: Intervals: 555 탎, 1.80 kHz
+141025-141547 Gray code: Intervals: 522 탎, 1.92 kHz
+141547-142102 Gray code: Intervals: 555 탎, 1.80 kHz
+142102-143699 Gray code: Intervals: 1.59 ms, 626 Hz
+143699-144254 Gray code: Intervals: 555 탎, 1.80 kHz
+144254-145851 Gray code: Intervals: 1.59 ms, 626 Hz
+145851-146406 Gray code: Intervals: 555 탎, 1.80 kHz
+146406-148004 Gray code: Intervals: 1.59 ms, 625 Hz
+148004-148559 Gray code: Intervals: 555 탎, 1.80 kHz
+148559-149080 Gray code: Intervals: 521 탎, 1.92 kHz
+149080-149635 Gray code: Intervals: 555 탎, 1.80 kHz
+149635-150156 Gray code: Intervals: 521 탎, 1.92 kHz
+150156-150711 Gray code: Intervals: 555 탎, 1.80 kHz
+150711-151232 Gray code: Intervals: 521 탎, 1.92 kHz
+151232-151787 Gray code: Intervals: 555 탎, 1.80 kHz
+151787-152308 Gray code: Intervals: 521 탎, 1.92 kHz
+152308-152863 Gray code: Intervals: 555 탎, 1.80 kHz
+152863-154461 Gray code: Intervals: 1.59 ms, 625 Hz
+154461-155016 Gray code: Intervals: 555 탎, 1.80 kHz
+155016-155537 Gray code: Intervals: 521 탎, 1.92 kHz
+155537-156092 Gray code: Intervals: 555 탎, 1.80 kHz
+156092-156613 Gray code: Intervals: 521 탎, 1.92 kHz
+156613-157168 Gray code: Intervals: 555 탎, 1.80 kHz
+157168-158765 Gray code: Intervals: 1.59 ms, 626 Hz
+158765-159320 Gray code: Intervals: 555 탎, 1.80 kHz
+159320-160918 Gray code: Intervals: 1.59 ms, 625 Hz
+160918-161473 Gray code: Intervals: 555 탎, 1.80 kHz
+161473-163070 Gray code: Intervals: 1.59 ms, 626 Hz
+163070-163625 Gray code: Intervals: 555 탎, 1.80 kHz
+163625-164146 Gray code: Intervals: 521 탎, 1.92 kHz
+164146-164701 Gray code: Intervals: 555 탎, 1.80 kHz
+164701-165223 Gray code: Intervals: 522 탎, 1.92 kHz
+165223-165778 Gray code: Intervals: 555 탎, 1.80 kHz
+165778-166299 Gray code: Intervals: 521 탎, 1.92 kHz
+166299-166854 Gray code: Intervals: 555 탎, 1.80 kHz
+166854-167375 Gray code: Intervals: 521 탎, 1.92 kHz
+167375-167930 Gray code: Intervals: 555 탎, 1.80 kHz
+167930-168451 Gray code: Intervals: 521 탎, 1.92 kHz
+168451-169006 Gray code: Intervals: 555 탎, 1.80 kHz
+169006-169527 Gray code: Intervals: 521 탎, 1.92 kHz
+169527-170082 Gray code: Intervals: 555 탎, 1.80 kHz
+170082-170603 Gray code: Intervals: 521 탎, 1.92 kHz
+170603-171158 Gray code: Intervals: 555 탎, 1.80 kHz
+171158-171680 Gray code: Intervals: 522 탎, 1.92 kHz
+171680-172235 Gray code: Intervals: 555 탎, 1.80 kHz
+172235-173832 Gray code: Intervals: 1.59 ms, 626 Hz
+173832-174387 Gray code: Intervals: 555 탎, 1.80 kHz
+174387-175984 Gray code: Intervals: 1.59 ms, 626 Hz
+175984-176539 Gray code: Intervals: 555 탎, 1.80 kHz
+176539-178137 Gray code: Intervals: 1.59 ms, 625 Hz
+178137-178692 Gray code: Intervals: 555 탎, 1.80 kHz
+178692-180289 Gray code: Intervals: 1.59 ms, 626 Hz
+180289-180844 Gray code: Intervals: 555 탎, 1.80 kHz
+180844-182442 Gray code: Intervals: 1.59 ms, 625 Hz
+182442-182997 Gray code: Intervals: 555 탎, 1.80 kHz
+0-4138 Gray code: Averages: 4.13 ms, 241 Hz
+4138-8551 Gray code: Averages: 4.27 ms, 233 Hz
+8551-12931 Gray code: Averages: 4.31 ms, 232 Hz
+12931-13486 Gray code: Averages: 3.37 ms, 296 Hz
+13486-15083 Gray code: Averages: 3.01 ms, 331 Hz
+15083-15638 Gray code: Averages: 2.60 ms, 383 Hz
+15638-16159 Gray code: Averages: 2.30 ms, 433 Hz
+16159-16714 Gray code: Averages: 2.08 ms, 478 Hz
+16714-18311 Gray code: Averages: 2.03 ms, 491 Hz
+18311-18866 Gray code: Averages: 1.88 ms, 530 Hz
+18866-20464 Gray code: Averages: 1.63 ms, 612 Hz
+20464-21019 Gray code: Averages: 1.24 ms, 802 Hz
+21019-21540 Gray code: Averages: 860 탎, 1.16 kHz
+21540-22095 Gray code: Averages: 860 탎, 1.16 kHz
+22095-22616 Gray code: Averages: 753 탎, 1.33 kHz
+22616-23171 Gray code: Averages: 753 탎, 1.33 kHz
+23171-24768 Gray code: Averages: 860 탎, 1.16 kHz
+24768-25323 Gray code: Averages: 860 탎, 1.16 kHz
+25323-25845 Gray code: Averages: 753 탎, 1.33 kHz
+25845-26399 Gray code: Averages: 753 탎, 1.33 kHz
+26399-26921 Gray code: Averages: 645 탎, 1.55 kHz
+26921-27476 Gray code: Averages: 645 탎, 1.55 kHz
+27476-29073 Gray code: Averages: 753 탎, 1.33 kHz
+29073-29628 Gray code: Averages: 753 탎, 1.33 kHz
+29628-30149 Gray code: Averages: 753 탎, 1.33 kHz
+30149-30704 Gray code: Averages: 753 탎, 1.33 kHz
+30704-31225 Gray code: Averages: 645 탎, 1.55 kHz
+31225-31780 Gray code: Averages: 645 탎, 1.55 kHz
+31780-33378 Gray code: Averages: 753 탎, 1.33 kHz
+33378-33933 Gray code: Averages: 753 탎, 1.33 kHz
+33933-35530 Gray code: Averages: 860 탎, 1.16 kHz
+35530-36085 Gray code: Averages: 860 탎, 1.16 kHz
+36085-36606 Gray code: Averages: 753 탎, 1.33 kHz
+36606-37161 Gray code: Averages: 753 탎, 1.33 kHz
+37161-38759 Gray code: Averages: 861 탎, 1.16 kHz
+38759-39314 Gray code: Averages: 861 탎, 1.16 kHz
+39314-39835 Gray code: Averages: 861 탎, 1.16 kHz
+39835-40390 Gray code: Averages: 861 탎, 1.16 kHz
+40390-41987 Gray code: Averages: 860 탎, 1.16 kHz
+41987-42542 Gray code: Averages: 860 탎, 1.16 kHz
+42542-44139 Gray code: Averages: 860 탎, 1.16 kHz
+44139-44694 Gray code: Averages: 860 탎, 1.16 kHz
+44694-46292 Gray code: Averages: 968 탎, 1.03 kHz
+46292-46847 Gray code: Averages: 968 탎, 1.03 kHz
+46847-48444 Gray code: Averages: 968 탎, 1.03 kHz
+48444-48999 Gray code: Averages: 968 탎, 1.03 kHz
+48999-49520 Gray code: Averages: 968 탎, 1.03 kHz
+49520-50075 Gray code: Averages: 968 탎, 1.03 kHz
+50075-51673 Gray code: Averages: 968 탎, 1.03 kHz
+51673-52228 Gray code: Averages: 968 탎, 1.03 kHz
+52228-53825 Gray code: Averages: 968 탎, 1.03 kHz
+53825-54380 Gray code: Averages: 968 탎, 1.03 kHz
+54380-55977 Gray code: Averages: 968 탎, 1.03 kHz
+55977-56532 Gray code: Averages: 968 탎, 1.03 kHz
+56532-57053 Gray code: Averages: 860 탎, 1.16 kHz
+57053-57608 Gray code: Averages: 860 탎, 1.16 kHz
+57608-58130 Gray code: Averages: 861 탎, 1.16 kHz
+58130-58685 Gray code: Averages: 861 탎, 1.16 kHz
+58685-59206 Gray code: Averages: 753 탎, 1.33 kHz
+59206-59761 Gray code: Averages: 753 탎, 1.33 kHz
+59761-60282 Gray code: Averages: 645 탎, 1.55 kHz
+60282-60837 Gray code: Averages: 645 탎, 1.55 kHz
+60837-62434 Gray code: Averages: 645 탎, 1.55 kHz
+62434-62989 Gray code: Averages: 645 탎, 1.55 kHz
+62989-63511 Gray code: Averages: 645 탎, 1.55 kHz
+63511-64066 Gray code: Averages: 645 탎, 1.55 kHz
+64066-64587 Gray code: Averages: 645 탎, 1.55 kHz
+64587-65142 Gray code: Averages: 645 탎, 1.55 kHz
+65142-66739 Gray code: Averages: 753 탎, 1.33 kHz
+66739-67294 Gray code: Averages: 753 탎, 1.33 kHz
+67294-68891 Gray code: Averages: 860 탎, 1.16 kHz
+68891-69446 Gray code: Averages: 860 탎, 1.16 kHz
+69446-71044 Gray code: Averages: 861 탎, 1.16 kHz
+71044-71599 Gray code: Averages: 861 탎, 1.16 kHz
+71599-72120 Gray code: Averages: 860 탎, 1.16 kHz
+72120-72675 Gray code: Averages: 860 탎, 1.16 kHz
+72675-73196 Gray code: Averages: 860 탎, 1.16 kHz
+73196-73751 Gray code: Averages: 860 탎, 1.16 kHz
+73751-74272 Gray code: Averages: 753 탎, 1.33 kHz
+74272-74827 Gray code: Averages: 753 탎, 1.33 kHz
+74827-75348 Gray code: Averages: 645 탎, 1.55 kHz
+75348-75903 Gray code: Averages: 645 탎, 1.55 kHz
+75903-76425 Gray code: Averages: 538 탎, 1.86 kHz
+76425-76980 Gray code: Averages: 538 탎, 1.86 kHz
+76980-77501 Gray code: Averages: 538 탎, 1.86 kHz
+77501-78056 Gray code: Averages: 538 탎, 1.86 kHz
+78056-78577 Gray code: Averages: 538 탎, 1.86 kHz
+78577-79132 Gray code: Averages: 538 탎, 1.86 kHz
+79132-79653 Gray code: Averages: 538 탎, 1.86 kHz
+79653-80208 Gray code: Averages: 538 탎, 1.86 kHz
+80208-81806 Gray code: Averages: 645 탎, 1.55 kHz
+81806-82360 Gray code: Averages: 645 탎, 1.55 kHz
+82360-83958 Gray code: Averages: 753 탎, 1.33 kHz
+83958-84513 Gray code: Averages: 753 탎, 1.33 kHz
+84513-86110 Gray code: Averages: 860 탎, 1.16 kHz
+86110-86665 Gray code: Averages: 860 탎, 1.16 kHz
+86665-88263 Gray code: Averages: 968 탎, 1.03 kHz
+88263-88818 Gray code: Averages: 968 탎, 1.03 kHz
+88818-90415 Gray code: Averages: 1.07 ms, 929 Hz
+90415-90970 Gray code: Averages: 1.07 ms, 929 Hz
+90970-96163 Gray code: Averages: 1.43 ms, 696 Hz
+96163-100577 Gray code: Averages: 1.82 ms, 548 Hz
+100577-104957 Gray code: Averages: 2.09 ms, 476 Hz
+104957-105511 Gray code: Averages: 2.09 ms, 476 Hz
+105511-107109 Gray code: Averages: 2.09 ms, 476 Hz
+107109-107664 Gray code: Averages: 2.09 ms, 476 Hz
+107664-108185 Gray code: Averages: 1.99 ms, 501 Hz
+108185-108740 Gray code: Averages: 1.99 ms, 501 Hz
+108740-110337 Gray code: Averages: 1.99 ms, 501 Hz
+110337-110892 Gray code: Averages: 1.99 ms, 501 Hz
+110892-112490 Gray code: Averages: 1.63 ms, 612 Hz
+112490-113045 Gray code: Averages: 1.24 ms, 802 Hz
+113045-113566 Gray code: Averages: 860 탎, 1.16 kHz
+113566-114121 Gray code: Averages: 861 탎, 1.16 kHz
+114121-114642 Gray code: Averages: 753 탎, 1.33 kHz
+114642-115197 Gray code: Averages: 753 탎, 1.33 kHz
+115197-116794 Gray code: Averages: 860 탎, 1.16 kHz
+116794-117349 Gray code: Averages: 860 탎, 1.16 kHz
+117349-117871 Gray code: Averages: 753 탎, 1.33 kHz
+117871-118426 Gray code: Averages: 753 탎, 1.33 kHz
+118426-118947 Gray code: Averages: 645 탎, 1.55 kHz
+118947-119502 Gray code: Averages: 645 탎, 1.55 kHz
+119502-121099 Gray code: Averages: 753 탎, 1.33 kHz
+121099-121654 Gray code: Averages: 753 탎, 1.33 kHz
+121654-122175 Gray code: Averages: 753 탎, 1.33 kHz
+122175-122730 Gray code: Averages: 753 탎, 1.33 kHz
+122730-123252 Gray code: Averages: 645 탎, 1.55 kHz
+123252-123807 Gray code: Averages: 645 탎, 1.55 kHz
+123807-125404 Gray code: Averages: 753 탎, 1.33 kHz
+125404-125959 Gray code: Averages: 753 탎, 1.33 kHz
+125959-127556 Gray code: Averages: 860 탎, 1.16 kHz
+127556-128111 Gray code: Averages: 860 탎, 1.16 kHz
+128111-128632 Gray code: Averages: 753 탎, 1.33 kHz
+128632-129187 Gray code: Averages: 753 탎, 1.33 kHz
+129187-130785 Gray code: Averages: 861 탎, 1.16 kHz
+130785-131340 Gray code: Averages: 861 탎, 1.16 kHz
+131340-131861 Gray code: Averages: 860 탎, 1.16 kHz
+131861-132416 Gray code: Averages: 860 탎, 1.16 kHz
+132416-134013 Gray code: Averages: 860 탎, 1.16 kHz
+134013-134568 Gray code: Averages: 860 탎, 1.16 kHz
+134568-136166 Gray code: Averages: 861 탎, 1.16 kHz
+136166-136721 Gray code: Averages: 861 탎, 1.16 kHz
+136721-138318 Gray code: Averages: 968 탎, 1.03 kHz
+138318-138873 Gray code: Averages: 968 탎, 1.03 kHz
+138873-140470 Gray code: Averages: 968 탎, 1.03 kHz
+140470-141025 Gray code: Averages: 968 탎, 1.03 kHz
+141025-141547 Gray code: Averages: 968 탎, 1.03 kHz
+141547-142102 Gray code: Averages: 968 탎, 1.03 kHz
+142102-143699 Gray code: Averages: 968 탎, 1.03 kHz
+143699-144254 Gray code: Averages: 968 탎, 1.03 kHz
+144254-145851 Gray code: Averages: 968 탎, 1.03 kHz
+145851-146406 Gray code: Averages: 968 탎, 1.03 kHz
+146406-148004 Gray code: Averages: 968 탎, 1.03 kHz
+148004-148559 Gray code: Averages: 968 탎, 1.03 kHz
+148559-149080 Gray code: Averages: 861 탎, 1.16 kHz
+149080-149635 Gray code: Averages: 861 탎, 1.16 kHz
+149635-150156 Gray code: Averages: 860 탎, 1.16 kHz
+150156-150711 Gray code: Averages: 860 탎, 1.16 kHz
+150711-151232 Gray code: Averages: 753 탎, 1.33 kHz
+151232-151787 Gray code: Averages: 753 탎, 1.33 kHz
+151787-152308 Gray code: Averages: 645 탎, 1.55 kHz
+152308-152863 Gray code: Averages: 645 탎, 1.55 kHz
+152863-154461 Gray code: Averages: 645 탎, 1.55 kHz
+154461-155016 Gray code: Averages: 645 탎, 1.55 kHz
+155016-155537 Gray code: Averages: 645 탎, 1.55 kHz
+155537-156092 Gray code: Averages: 645 탎, 1.55 kHz
+156092-156613 Gray code: Averages: 645 탎, 1.55 kHz
+156613-157168 Gray code: Averages: 645 탎, 1.55 kHz
+157168-158765 Gray code: Averages: 753 탎, 1.33 kHz
+158765-159320 Gray code: Averages: 753 탎, 1.33 kHz
+159320-160918 Gray code: Averages: 861 탎, 1.16 kHz
+160918-161473 Gray code: Averages: 861 탎, 1.16 kHz
+161473-163070 Gray code: Averages: 860 탎, 1.16 kHz
+163070-163625 Gray code: Averages: 860 탎, 1.16 kHz
+163625-164146 Gray code: Averages: 860 탎, 1.16 kHz
+164146-164701 Gray code: Averages: 860 탎, 1.16 kHz
+164701-165223 Gray code: Averages: 861 탎, 1.16 kHz
+165223-165778 Gray code: Averages: 861 탎, 1.16 kHz
+165778-166299 Gray code: Averages: 753 탎, 1.33 kHz
+166299-166854 Gray code: Averages: 753 탎, 1.33 kHz
+166854-167375 Gray code: Averages: 645 탎, 1.55 kHz
+167375-167930 Gray code: Averages: 645 탎, 1.55 kHz
+167930-168451 Gray code: Averages: 538 탎, 1.86 kHz
+168451-169006 Gray code: Averages: 538 탎, 1.86 kHz
+169006-169527 Gray code: Averages: 538 탎, 1.86 kHz
+169527-170082 Gray code: Averages: 538 탎, 1.86 kHz
+170082-170603 Gray code: Averages: 538 탎, 1.86 kHz
+170603-171158 Gray code: Averages: 538 탎, 1.86 kHz
+171158-171680 Gray code: Averages: 538 탎, 1.86 kHz
+171680-172235 Gray code: Averages: 538 탎, 1.86 kHz
+172235-173832 Gray code: Averages: 645 탎, 1.55 kHz
+173832-174387 Gray code: Averages: 645 탎, 1.55 kHz
+174387-175984 Gray code: Averages: 753 탎, 1.33 kHz
+175984-176539 Gray code: Averages: 753 탎, 1.33 kHz
+176539-178137 Gray code: Averages: 861 탎, 1.16 kHz
+178137-178692 Gray code: Averages: 861 탎, 1.16 kHz
+178692-180289 Gray code: Averages: 968 탎, 1.03 kHz
+180289-180844 Gray code: Averages: 968 탎, 1.03 kHz
+180844-182442 Gray code: Averages: 1.07 ms, 929 Hz
+182442-182997 Gray code: Averages: 1.07 ms, 929 Hz
